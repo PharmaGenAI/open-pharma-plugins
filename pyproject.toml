@@ -42,7 +42,7 @@ field-training-fixtures = ["pypdfium2>=4,<6", "python-pptx>=1,<2", "reportlab>=4
 next-best-engagement = []
 territory-alignment = []
 competitive-intelligence = ["pypdfium2>=4,<6", "python-docx>=1,<2"]
-campaign-studio = ["jinja2>=3.1,<4", "pypdf>=5,<7", "reportlab>=4,<6"]
+campaign-studio = ["jinja2>=3.1,<4", "pypdf>=5,<8", "reportlab>=4,<6"]
 all = [
     "requests>=2.31,<3",
     "openai>=1,<4",
@@ -51,7 +51,7 @@ all = [
     "python-docx>=1,<2",
     "reportlab>=4,<6",
     "jinja2>=3.1,<4",
-    "pypdf>=5,<7",
+    "pypdf>=5,<8",
 ]
 
 [dependency-groups]
